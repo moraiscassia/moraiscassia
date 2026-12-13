@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="246" viewBox="0 0 1100 246" role="img" aria-labelledby="title">
+<title id="title">Cássia Morais</title>
+<defs>
+<radialGradient id="sky" cx="73%" cy="44%" r="78%">
+<stop stop-color="#392454"/><stop offset=".65" stop-color="#211737"/><stop offset="1" stop-color="#130f25"/>
+</radialGradient>
+<radialGradient id="mist"><stop stop-color="#bc8ce6" stop-opacity=".34"/><stop offset="1" stop-color="#8753df" stop-opacity="0"/></radialGradient>
+<clipPath id="edge"><rect width="1100" height="246" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1100" height="246" fill="url(#sky)"/>
+<ellipse rx="520" ry="118" transform="translate(967 40) rotate(-22)" fill="url(#mist)"/>
+<ellipse rx="460" ry="100" transform="translate(123 256) rotate(-16)" fill="url(#mist)" opacity=".62"/>
+<path d="M89 71h2M185 164h2M254 42h2M369 207h2M696 48h2M847 143h2M942 72h2M1004 179h2M772 198h2M1042 36h2" stroke="#f2deff" stroke-opacity=".45" stroke-width="1.6"/>
+</g>
+<text x="550" y="148" text-anchor="middle" fill="#f8f1ff" font-family="Georgia,serif" font-size="76" letter-spacing="1">Cássia Morais</text>
+</svg>

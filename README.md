@@ -1,7 +1,7 @@
-# Oi, eu sou a Cássia! 👋
+![Cássia Morais](assets/cassia.svg)
 
-Estudo Ciência da Computação na UFPel e trabalho com análise de dados e automação. Gosto de investigar como as pessoas usam uma página e o que os dados revelam sobre essa experiência.
+Olá, tudo bem? Me chamo Cássia! 💜
 
-**Tecnologias** · C, Python, JavaScript, HTML, CSS, SQL e Git
+Minha trajetória na tecnologia começou em 2020, no IFSul, onde me formei como técnica em Informática e descobri meu interesse pela computação. Atualmente, curso Ciência da Computação na UFPel e me interesso pelas áreas de dados, inteligência artificial e automação.
 
 [LinkedIn](https://www.linkedin.com/in/c%C3%A1ssia-morais-2a2115214/)
