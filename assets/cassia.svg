@@ -1,87 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="246" viewBox="0 0 1100 246" role="img" aria-labelledby="title">
 <title id="title">Cássia Morais</title>
 <defs>
-<radialGradient id="sky" cx="78%" cy="70%" r="74%">
-<stop stop-color="#473459"/><stop offset=".48" stop-color="#211c38"/><stop offset="1" stop-color="#100f20"/>
+<radialGradient id="sky" cx="73%" cy="44%" r="78%">
+<stop stop-color="#392454"/><stop offset=".65" stop-color="#211737"/><stop offset="1" stop-color="#130f25"/>
 </radialGradient>
-<radialGradient id="light"><stop stop-color="#ffeaff"/><stop offset=".18" stop-color="#d4baff" stop-opacity=".5"/><stop offset="1" stop-color="#b57df4" stop-opacity="0"/></radialGradient>
-<path id="star" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12" fill="#fff5ff"/>
+<radialGradient id="mist"><stop stop-color="#bc8ce6" stop-opacity=".34"/><stop offset="1" stop-color="#8753df" stop-opacity="0"/></radialGradient>
+<clipPath id="edge"><rect width="1100" height="246" rx="18"/></clipPath>
 </defs>
-<rect width="1100" height="246" rx="18" fill="url(#sky)"/>
-<g fill="#dbcfff">
-<circle cx="428" cy="200" r="1" opacity="0.8"/>
-<circle cx="384" cy="56" r="1" opacity="0.2"/>
-<circle cx="1082" cy="43" r="1" opacity="0.9"/>
-<circle cx="769" cy="82" r="1" opacity="0.6"/>
-<circle cx="742" cy="148" r="1" opacity="0.9"/>
-<circle cx="245" cy="205" r="1" opacity="0.7"/>
-<circle cx="634" cy="171" r="1" opacity="0.7"/>
-<circle cx="682" cy="139" r="1" opacity="0.9"/>
-<circle cx="998" cy="81" r="1" opacity="0.2"/>
-<circle cx="858" cy="204" r="1" opacity="0.2"/>
-<circle cx="1005" cy="72" r="1" opacity="0.3"/>
-<circle cx="638" cy="59" r="1" opacity="0.9"/>
-<circle cx="751" cy="60" r="1" opacity="0.5"/>
-<circle cx="151" cy="210" r="1" opacity="0.7"/>
-<circle cx="80" cy="217" r="1" opacity="0.8"/>
-<circle cx="1073" cy="103" r="1" opacity="0.4"/>
-<circle cx="980" cy="24" r="1" opacity="0.3"/>
-<circle cx="178" cy="182" r="1" opacity="0.4"/>
-<circle cx="71" cy="51" r="1" opacity="0.8"/>
-<circle cx="367" cy="12" r="1" opacity="0.9"/>
-<circle cx="1072" cy="91" r="1" opacity="0.4"/>
-<circle cx="562" cy="173" r="1" opacity="0.8"/>
-<circle cx="887" cy="232" r="1" opacity="0.5"/>
-<circle cx="939" cy="79" r="1" opacity="0.9"/>
-<circle cx="662" cy="146" r="1" opacity="0.4"/>
-<circle cx="82" cy="51" r="1" opacity="0.4"/>
-<circle cx="81" cy="185" r="1" opacity="0.5"/>
-<circle cx="654" cy="21" r="1" opacity="0.7"/>
-<circle cx="16" cy="23" r="1" opacity="0.2"/>
-<circle cx="722" cy="87" r="1" opacity="0.7"/>
-<circle cx="468" cy="216" r="1" opacity="0.6"/>
-<circle cx="192" cy="53" r="1" opacity="0.3"/>
-<circle cx="951" cy="224" r="1" opacity="0.7"/>
-<circle cx="101" cy="20" r="1" opacity="0.5"/>
-<circle cx="1036" cy="220" r="1" opacity="0.7"/>
-<circle cx="682" cy="78" r="1" opacity="0.5"/>
-<circle cx="927" cy="74" r="1" opacity="0.3"/>
-<circle cx="155" cy="191" r="1" opacity="0.3"/>
-<circle cx="609" cy="12" r="1" opacity="0.7"/>
-<circle cx="801" cy="207" r="1" opacity="0.6"/>
-<circle cx="591" cy="169" r="1" opacity="0.7"/>
-<circle cx="738" cy="153" r="1" opacity="0.4"/>
-<circle cx="933" cy="210" r="1" opacity="0.6"/>
-<circle cx="372" cy="213" r="1" opacity="0.9"/>
-<circle cx="675" cy="15" r="1" opacity="0.6"/>
-<circle cx="321" cy="195" r="1" opacity="0.5"/>
-<circle cx="822" cy="142" r="1" opacity="0.8"/>
-<circle cx="328" cy="37" r="1" opacity="0.4"/>
-<circle cx="667" cy="53" r="1" opacity="0.6"/>
-<circle cx="165" cy="29" r="1" opacity="0.3"/>
-<circle cx="594" cy="84" r="1" opacity="0.7"/>
-<circle cx="530" cy="181" r="1" opacity="0.5"/>
-<circle cx="963" cy="156" r="1" opacity="0.7"/>
-<circle cx="963" cy="61" r="1" opacity="0.8"/>
-<circle cx="598" cy="131" r="1" opacity="0.5"/>
-<circle cx="394" cy="213" r="1" opacity="0.6"/>
-<circle cx="866" cy="223" r="1" opacity="0.9"/>
-<circle cx="732" cy="56" r="1" opacity="0.4"/>
-<circle cx="714" cy="105" r="1" opacity="0.4"/>
-<circle cx="835" cy="105" r="1" opacity="0.4"/>
-<circle cx="1069" cy="88" r="1" opacity="0.6"/>
-<circle cx="644" cy="27" r="1" opacity="0.4"/>
-<circle cx="869" cy="27" r="1" opacity="0.7"/>
-<circle cx="221" cy="63" r="1" opacity="0.6"/>
-<circle cx="470" cy="15" r="1" opacity="0.2"/>
+<g clip-path="url(#edge)">
+<rect width="1100" height="246" fill="url(#sky)"/>
+<ellipse rx="520" ry="118" transform="translate(967 40) rotate(-22)" fill="url(#mist)"/>
+<ellipse rx="460" ry="100" transform="translate(123 256) rotate(-16)" fill="url(#mist)" opacity=".62"/>
+<path d="M89 71h2M185 164h2M254 42h2M369 207h2M696 48h2M847 143h2M942 72h2M1004 179h2M772 198h2M1042 36h2" stroke="#f2deff" stroke-opacity=".45" stroke-width="1.6"/>
 </g>
-<g transform="translate(589 95) scale(0.66)"><circle r="36" fill="url(#light)" opacity=".72"/><use href="#star"/></g>
-<g transform="translate(710 165) scale(0.8)"><circle r="36" fill="url(#light)" opacity=".72"/><use href="#star"/></g>
-<g transform="translate(813 61) scale(0.82)"><circle r="36" fill="url(#light)" opacity=".72"/><use href="#star"/></g>
-<g transform="translate(910 126) scale(0.5)"><circle r="36" fill="url(#light)" opacity=".72"/><use href="#star"/></g>
-<g transform="translate(1021 83) scale(0.72)"><circle r="36" fill="url(#light)" opacity=".72"/><use href="#star"/></g>
-<g transform="translate(977 200) scale(0.45)"><circle r="36" fill="url(#light)" opacity=".72"/><use href="#star"/></g>
-<g transform="translate(518 191) scale(0.38)"><circle r="36" fill="url(#light)" opacity=".72"/><use href="#star"/></g>
-<g transform="translate(254 39) scale(0.37)"><circle r="36" fill="url(#light)" opacity=".72"/><use href="#star"/></g>
-<text x="65" y="148" fill="#f8f1ff" font-family="Georgia,serif" font-size="76" letter-spacing="1">Cássia Morais</text>
+<text x="550" y="148" text-anchor="middle" fill="#f8f1ff" font-family="Georgia,serif" font-size="76" letter-spacing="1">Cássia Morais</text>
 </svg>
