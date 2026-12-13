@@ -4,9 +4,6 @@
 <radialGradient id="sky" cx="78%" cy="70%" r="74%">
 <stop stop-color="#473459"/><stop offset=".48" stop-color="#211c38"/><stop offset="1" stop-color="#100f20"/>
 </radialGradient>
-<radialGradient id="planet" cx="65%" cy="70%" r="75%">
-<stop offset=".47" stop-color="#141126"/><stop offset=".79" stop-color="#322749"/><stop offset=".94" stop-color="#937bb7"/><stop offset="1" stop-color="#fbe4ff"/>
-</radialGradient>
 <radialGradient id="light"><stop stop-color="#ffeaff"/><stop offset=".18" stop-color="#d4baff" stop-opacity=".5"/><stop offset="1" stop-color="#b57df4" stop-opacity="0"/></radialGradient>
 <path id="star" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12" fill="#fff5ff"/>
 </defs>
@@ -80,7 +77,7 @@
 </g>
 <g transform="translate(835 125) rotate(-19)">
 <ellipse rx="222" ry="47" fill="none" stroke="#ddc6ff" stroke-opacity=".48"/>
-<circle r="73" fill="url(#planet)"/>
+
 <path d="M-222 0a222 47 0 0 0 444 0" fill="none" stroke="#e2cdff" stroke-width="1.4"/>
 <circle cx="185" cy="26" r="5" fill="#ffe5cf"/>
 </g>
